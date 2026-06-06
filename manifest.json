@@ -1,0 +1,30 @@
+{
+  "row": 235,
+  "provider": "Cloudflare Pages",
+  "target": "https://lestallion.com/blogs/product-reviews/best-voice-recorders-for-meetings",
+  "prev": "https://ls-card-holders-234.fly.dev/index.html",
+  "t1_url": "https://ls-voice-recorders-235.pages.dev/index.html",
+  "repo": "https://github.com/armaragex/lestallion-voice-recorders-235",
+  "pages": [
+    "about.html",
+    "controls-workflow.html",
+    "transcription-files.html",
+    "privacy.html",
+    "meeting-clarity.html",
+    "portable-field-use.html",
+    "battery-storage.html",
+    "contact.html",
+    "team-value.html",
+    "index.html"
+  ],
+  "images": [
+    "image-8.webp",
+    "image-3.webp",
+    "image-2.webp",
+    "image-4.webp",
+    "image-5.webp",
+    "image-1.webp",
+    "image-6.webp",
+    "image-7.webp"
+  ]
+}
